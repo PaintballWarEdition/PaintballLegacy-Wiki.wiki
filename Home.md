@@ -33,3 +33,5 @@ In the classic TeamDeathMatch mode 2 teams compete against each other to bombard
 * MineCrystalSpain
 * Lamont Ellingson
 * Meegacoolman
+
+[Wiki Home](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Home) | [Bukkit Project](https://dev.bukkit.org/projects/paintball_pure_war) | [Source Code](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki) | [Issues](https://dev.bukkit.org/projects/paintball_pure_war/pages/issues)
