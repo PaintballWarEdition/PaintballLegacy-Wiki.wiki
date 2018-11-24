@@ -54,3 +54,7 @@
 ##### /pb arena <name> enable	- Enables an arena	
 ##### /pb arena info <name>	- Get some information on the arena	
 ##### /pb arena list	- Displays a list of all arenas
+
+[<- Previous Page](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-How-to-Start)
+
+[Wiki Home](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Home) | [Bukkit Project](https://dev.bukkit.org/projects/paintball_pure_war) | [Source Code](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki) | [Issues](https://dev.bukkit.org/projects/paintball_pure_war/pages/issues)
