@@ -35,6 +35,6 @@ In the classic TeamDeathMatch mode 2 teams compete against each other to bombard
 * Meegacoolman
 
 
-                                          [Next Page](https://dev.bukkit.org/projects/paintball_pure_war/pages/documentation/how-to-start)
+                                          [Page_2](https://dev.bukkit.org/projects/paintball_pure_war/pages/documentation/how-to-start)
 
 [Wiki Home](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Home) | [Bukkit Project](https://dev.bukkit.org/projects/paintball_pure_war) | [Source Code](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki) | [Issues](https://dev.bukkit.org/projects/paintball_pure_war/pages/issues)
