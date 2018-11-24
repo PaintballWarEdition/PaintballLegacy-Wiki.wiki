@@ -76,6 +76,6 @@ _You are done! You have created an arena and you have set a lobby spawn point. T
 
 * **Hint**: If you have some problem / bug or incompatibility to an other plugin, you can always look into the configuration file, if it is caused by a feature which can be disabled. 
 
-[<- Previous Page](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki)
+[<- Previous Page](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki) [Next Page ->](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Commands-and-Permissions)
 
 [Wiki Home](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Home) | [Bukkit Project](https://dev.bukkit.org/projects/paintball_pure_war) | [Source Code](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki) | [Issues](https://dev.bukkit.org/projects/paintball_pure_war/pages/issues)
