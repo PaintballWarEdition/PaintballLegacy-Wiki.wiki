@@ -9,9 +9,7 @@ In the classic TeamDeathMatch mode 2 teams compete against each other to bombard
 
 
 **BukkitDev Page**: https://dev.bukkit.org/projects/paintball_pure_war
-
 **Wiki**: https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki
-
 **Issue Tracker**: https://dev.bukkit.org/projects/paintball_pure_war/issues
 
 
