@@ -60,14 +60,13 @@ The match will automatically start when there joined enough players the lobby. Y
 
 
 ## That's it!
-_You are done! You have created an arena and you have set a lobby spawn point. The next step is to change the paintball config to your needs and preferences. Take a look at the configuration documentation here._
-_For more specific documentation about the different paintball features, you can take a look at this documentation overview here. _
-_Below you have some usefull hints about common other problems. Have fun!_
+_You are done! You have created an arena and you have set a lobby spawn point. The next step is to change the paintball config to your needs and preferences. Take a look at the configuration documentation here. For more specific documentation about the different paintball features, you can take a look at this documentation overview here. Below you have some usefull hints about common other problems. Have fun!_
 
 
 
 ## Hints about the common reported problems:
-* Hint: Paintball interferes with plugins that make players invisible to each other, because Paintball makes the players in the lobby visible for each other. 
+
+* **Hint**: Paintball interferes with plugins that make players invisible to each other, because Paintball makes the players in the lobby visible for each other. 
 
 * **Hint**: If you rename or delete your world, then it is very likely, that the saved locations inside this world (lobby and arena spawnpoints) are messed up. Paintball will also attempt to load or even create worlds, when it finds a saved spawnpoint in it. Therefore you will need to remove these spawn points, before your remove the world. 
 
