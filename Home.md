@@ -8,8 +8,10 @@ Paintball is a fast paced and action packed multiplayer game.
 In the classic TeamDeathMatch mode 2 teams compete against each other to bombard each other with snowballs. Once a player is hit, he's out and automatically leaves the arena and has to wait in the paintball lobby for his mates to finish and the next match to start. In the Paintball lobby you will meet all paintball players, choose your team and wait for enough players, or the end of the last match. When all conditions are met, a countdown starts which announces the next match.
 
 
-**BukkitDev Page**: https://dev.bukkit.org/projects/paintball_pure_war,
-**Wiki**: https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki,
+**BukkitDev Page**: https://dev.bukkit.org/projects/paintball_pure_war
+
+**Wiki**: https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki
+
 **Issue Tracker**: https://dev.bukkit.org/projects/paintball_pure_war/issues
 
 
