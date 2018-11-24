@@ -18,8 +18,18 @@ In the classic TeamDeathMatch mode 2 teams compete against each other to bombard
 ## Donators
 **A big "thank you" to everybody who is keeping my motivation up through donations!**
 
- OklaMokla    zrocweb    Brian
- mattmc291    treestompz    hector22x
- IceRhal     Lars    xprotect
- TheOnlyRealTGS    breachSWE	  jeracom   
- MineCrystalSpain Lamont Ellingson Meegacoolman
+* OklaMokla
+* zrocweb
+* Brian
+* mattmc291 
+* treestompz
+* hector22x
+* IceRhal
+* Lars
+* xprotect
+* TheOnlyRealTGS
+* breachSWE
+* jeracom
+* MineCrystalSpain
+* Lamont Ellingson
+* Meegacoolman
