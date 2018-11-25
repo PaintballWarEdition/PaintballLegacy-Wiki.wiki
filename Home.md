@@ -15,7 +15,18 @@ In the classic TeamDeathMatch mode 2 teams compete against each other to bombard
 **Issue Tracker**: https://dev.bukkit.org/projects/paintball_pure_war/issues
 
 
-## Donators
+***
+
+Some license stuff:
+
+You can find the full license terms here: https://dev.bukkit.org/projects/paintball_pure_war/license
+
+You can find a basic summary of it at the bottom of this page.
+
+***
+
+
+## Donators ![](https://i.imgur.com/5uzFC5c.png)
 **A big "thank you" to everybody who is keeping my motivation up through donations!**
 
 * OklaMokla
@@ -33,6 +44,10 @@ In the classic TeamDeathMatch mode 2 teams compete against each other to bombard
 * MineCrystalSpain
 * Lamont Ellingson
 * Meegacoolman
+
+If you like this plugin, don't spare the effort to [Click here to donate](https://www.paypal.com/donate/?token=NhIrDTc4WyFAtKakNLwOlxctxnb5XURPE3M_84dazn-3_oLqs9F_saX5jo4uWqDHq5EM0m&country.x=US&locale.x=US) any amount which you consider reasonable and/or leave a positive comment!
+
+If you are interested in supporting my development of Paintball beyond a one-time donation, feel free to contact me via Private Message.
 
 
 [Next Page ->](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-How-to-Start)
