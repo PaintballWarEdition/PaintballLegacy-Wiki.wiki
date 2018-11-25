@@ -12,4 +12,6 @@
 
 [Features](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Features)
 
+[Ideas](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Ideas)
+
 Coming soon...
