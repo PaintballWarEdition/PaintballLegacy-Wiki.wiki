@@ -20,4 +20,4 @@
 ***
 
 
-[My other PLUGINS](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/My-other-PLUGINS)
+[My other Plugins](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/My-other-PLUGINS)
