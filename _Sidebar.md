@@ -6,4 +6,6 @@
 
 [Documentation Command Signs and Stats Signs](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-Command-Signs-and-Stats-Signs)
 
+[Documentation/FAQ](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-FAQ)
+
 Coming soon...
