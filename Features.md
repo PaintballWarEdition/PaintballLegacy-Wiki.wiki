@@ -13,8 +13,12 @@
 * The breaking of blocks, picking up and throwing away items, removal of the helmet (etc.) is blocked during a match and in the lobby.
 * Damage and starvation are also turned off in the lobby.
 * Commands from other plugins that have nothing to do with paintball, are blocked in the lobby. So player can't teleport, or use commands as a benefit. Exceptions are client-cheat-mods (I recommend NoCheat+) and Ops and people with the admin-permission. Inventories must be emptied before entering the lobby and on leaving the lobby the inventories are cleared again, so paintball and survival remain strictly separated.
-On leaving or restarting of the server, players will be kicked from the lobby and their inventories are cleared properly.
-Option for infinite balls and extras
-Some extra stuff already implemented:
-Grenades: Thrown eggs will explode and shoot snowballs in all directions!
-Airstrike: You can mark a location with a stick (only you can then see this marking), which will be bombed by the bomber-chicken with deadly egg-grenades on fly-over!
+* On leaving or restarting of the server, players will be kicked from the lobby and their inventories are cleared properly.
+* Option for infinite balls and extras
+### Some extra stuff already implemented:
+* Grenades: Thrown eggs will explode and shoot snowballs in all directions!
+* Airstrike: You can mark a location with a stick (only you can then see this marking), which will be bombed by the bomber-chicken with deadly egg-grenades on fly-over!
+
+[<- Previous Page](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-Translations)
+
+[Wiki Home](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Home) | [Bukkit Project](https://dev.bukkit.org/projects/paintball_pure_war) | [Source Code](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki) | [Issues](https://dev.bukkit.org/projects/paintball_pure_war/pages/issues)
