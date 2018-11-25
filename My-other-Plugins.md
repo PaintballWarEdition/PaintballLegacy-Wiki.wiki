@@ -24,4 +24,8 @@ HomeStations offers home <-> spawn teleportation via special "stations" built by
 1. [Dreamworld](https://dev.bukkit.org/projects/dreamworld)
 The plugin is quite outdated. Unfortunly I am too buisy with other projects currently. So if you want to help out by picking up this project and fixing its issues, let me know.
 
+
+***
+
+
 [Wiki Home](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Home) | [Bukkit Project](https://dev.bukkit.org/projects/paintball_pure_war) | [Source Code](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki) | [Issues](https://dev.bukkit.org/projects/paintball_pure_war/pages/issues)
