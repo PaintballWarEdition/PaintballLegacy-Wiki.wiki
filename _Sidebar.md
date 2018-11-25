@@ -4,4 +4,6 @@
 
 [Commands and Permissions](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Commands-and-Permissions)
 
+[Documentation Command Signs and Stats Signs](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-Command-Signs-and-Stats-Signs)
+
 Coming soon...
