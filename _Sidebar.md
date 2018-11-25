@@ -8,4 +8,6 @@
 
 [Documentation/FAQ](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-FAQ)
 
+[Documentation/Translations](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-Translations)
+
 Coming soon...
