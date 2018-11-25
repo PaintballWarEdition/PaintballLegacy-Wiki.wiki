@@ -73,3 +73,7 @@ Many servers sell their server economy money for real money to players nowadays.
 There is only a very limited amount of valid usecases for this: For example it could be useful for servers which are oriented around minigames only and which don't sell their server economy to their players.
 However due to those servers which abused this in the past it was decided to not include this for now.
 As a compromise you can however configure paintball to additionally reward players in your servers economy.
+
+[<- Previous Page](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-Command-Signs-and-Stats-Signs) │ [Next Page ->](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-Translations)
+
+[Wiki Home](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Home) | [Bukkit Project](https://dev.bukkit.org/projects/paintball_pure_war) | [Source Code](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki) | [Issues](https://dev.bukkit.org/projects/paintball_pure_war/pages/issues)
