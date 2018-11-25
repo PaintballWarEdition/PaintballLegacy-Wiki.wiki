@@ -14,4 +14,6 @@
 
 [Ideas](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Ideas)
 
+[Issues](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Issues)
+
 Coming soon...
