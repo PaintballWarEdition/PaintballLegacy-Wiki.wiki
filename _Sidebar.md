@@ -17,5 +17,7 @@
 [Issues](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Issues)
 
 
+***
+
 
 [My other PLUGINS](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/My-other-PLUGINS)
