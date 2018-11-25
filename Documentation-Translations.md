@@ -42,6 +42,6 @@ Tell Paintball to load your custom language file. Do that by editing the config.
 Reload Paintball and check the log: If something goes wrong, because your translation has mistakes, Paintball will log a warning and use the default language (enUS) instead of your translation!
 Hint: Some servers seem to have problems with special characters like "ö, ä, ß, ü, .." . These will completly mess things up and makes it impossible for Paintball to print a proper error message about what is wrong with your translation. Should you ever get some strange error you don't understand, search first for special characters and replace them! Since version 1.1.9 you can try to get the special characters working by encoding your language file in UTF-8 without BOM. And since version 1.2.0 you can even change the encoding which paintball shall try to read your file with inside the Language config section.
 
-[<- Previous Page](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-FAQ)
+[<- Previous Page](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-FAQ) │ [Next Page ->](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Features)
 
 [Wiki Home](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Home) | [Bukkit Project](https://dev.bukkit.org/projects/paintball_pure_war) | [Source Code](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki) | [Issues](https://dev.bukkit.org/projects/paintball_pure_war/pages/issues)
