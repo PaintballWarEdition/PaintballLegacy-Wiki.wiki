@@ -38,6 +38,6 @@ Maybe you put some not-existing/not-supported stats value there instead?
 
 Note: You must have the permission paintball.admin to create a sign! 
 
-[<- Previous Page](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Commands-and-Permissions)
+[<- Previous Page](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Commands-and-Permissions) │ [Next Page ->](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-FAQ)
 
 [Wiki Home](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Home) | [Bukkit Project](https://dev.bukkit.org/projects/paintball_pure_war) | [Source Code](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki) | [Issues](https://dev.bukkit.org/projects/paintball_pure_war/pages/issues)
