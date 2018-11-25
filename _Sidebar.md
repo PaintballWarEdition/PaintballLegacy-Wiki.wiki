@@ -1,14 +1,14 @@
 [Home](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki)
 
-[Documentation How to Start](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-How-to-Start)
+[How to Start](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/How-to-Start)
 
 [Commands and Permissions](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Commands-and-Permissions)
 
-[Documentation Command Signs and Stats Signs](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-Command-Signs-and-Stats-Signs)
+[Command Signs and Stats Signs](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Command-Signs-and-Stats-Signs)
 
-[Documentation/FAQ](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-FAQ)
+[FAQ](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/FAQ)
 
-[Documentation/Translations](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-Translations)
+[Translations](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Translations)
 
 [Features](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Features)
 
