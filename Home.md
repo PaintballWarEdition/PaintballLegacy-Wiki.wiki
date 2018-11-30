@@ -50,6 +50,6 @@ If you like this plugin, don't spare the effort to [Click here to donate](https:
 If you are interested in supporting my development of Paintball beyond a one-time donation, feel free to contact me via Private Message.
 
 
-[Next Page ->](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Documentation-How-to-Start)
+[Next Page ->](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/How-to-Start)
 
 [Wiki Home](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Home) | [Bukkit Project](https://dev.bukkit.org/projects/paintball_pure_war) | [Source Code](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki) | [Issues](https://dev.bukkit.org/projects/paintball_pure_war/pages/issues)
