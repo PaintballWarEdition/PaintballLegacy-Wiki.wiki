@@ -33,7 +33,8 @@ Paintball doesn't care where your arena is or how it looks like. You don't need 
 
 4. **Add spawn point for the spectators**
 
- This step is often forgotten: The arena will not be ready,before you also have set a spawn point for the spectators: /pb arena <name_of_your_arena> spec
+ This step is often forgotten: The arena will not be ready, you also have to set a spawn point for the spectators:
+ Run the command for spectator spawn point: /pb arena <name_of_your_arena> spec spawn
 
 
 
@@ -56,7 +57,7 @@ They will be moved into a random team when a match starts. Alternatively they ca
 They can also just hang around in the lobby without participating in matches by typing /pb lobby or /pb leave team, if they have joined a team before.
 And they can also choose to again be randomly moved into a team when a match starts by typing /pb random. 
 
-The match will automatically start when there joined enough players the lobby. You can get an overview over the players in the lobby by typing /pb list.
+The match will automatically start when enough players joined the lobby. You can get an overview over the players in the lobby by typing /pb list.
 
 
 ## That's it!
