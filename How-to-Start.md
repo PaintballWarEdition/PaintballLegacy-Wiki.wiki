@@ -29,7 +29,7 @@ Paintball doesn't care where your arena is or how it looks like. You don't need 
 
 3. **Add spawn points for each team**
 
- Traditionally there are two teams, red and blue. Both teams need at least 1 spawn point. Lets go ahead and add those: go to the position you want that the players of the blue team will spawn later and set the spawn point by running this command: /pb arena <the_name_of_your_arena> blue. You can add as many spawn points as you want to your arena: Paintball will later randomly select a spawn location for each player. Repeat this step for the spawn point(s) of the red team: /pb <name_of_your_arena> red
+ Traditionally there are two teams, red and blue. Both teams need at least 1 spawn point. Let's go ahead and add those: go to the position you want that the players of the blue team will spawn later and set the spawn point by running this command: /pb arena <the_name_of_your_arena> blue spawn. You can add as many spawn points as you want to your arena.  Just repeat the command at different locations.  Paintball will later randomly select a spawn location for each player. Repeat this step for the spawn point(s) of the red team: /pb <name_of_your_arena> red spawn.
 
 4. **Add spawn point for the spectators**
 
