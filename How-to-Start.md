@@ -25,21 +25,21 @@ Paintball doesn't care where your arena is or how it looks like. You don't need 
 
 2. **Give your arena a name**
 
- You will now have to let Paintball know, that there shall be a new arena. Arenas are identified by name, so all arena names have to be unique. Run this command to inform Paintball about your new arena: /pb arena <name_of_your_arena>
+ You will now have to let Paintball know, that there shall be a new arena. Arenas are identified by name, so all arena names have to be unique. Run this command to inform Paintball about your new arena: `/pb arena <name_of_your_arena>`
 
 3. **Add spawn points for each team**
 
- Traditionally there are two teams, red and blue. Both teams need at least 1 spawn point. Let's go ahead and add those: go to the position you want that the players of the blue team will spawn later and set the spawn point by running this command: /pb arena <the_name_of_your_arena> blue spawn. You can add as many spawn points as you want to your arena.  Just repeat the command at different locations.  Paintball will later randomly select a spawn location for each player. Repeat this step for the spawn point(s) of the red team: /pb <name_of_your_arena> red spawn.
+ Traditionally there are two teams, red and blue. Both teams need at least 1 spawn point. Let's go ahead and add those: go to the position you want that the players of the blue team will spawn later and set the spawn point by running this command: `/pb arena <the_name_of_your_arena> blue`. You can add as many spawn points as you want to your arena.  Just repeat the command at different locations.  Paintball will later randomly select a spawn location for each player. Repeat this step for the spawn point(s) of the red team: `/pb <name_of_your_arena> red`.
 
 4. **Add spawn point for the spectators**
 
  This step is often forgotten: The arena will not be ready, you also have to set a spawn point for the spectators:
- Run the command for spectator spawn point: /pb arena <name_of_your_arena> spec spawn
+ Run the command for spectator spawn point: `/pb arena <name_of_your_arena> spec`
 
 
 
-_That's it! Your arena should now be ready. You can check this by typing /pb arena <name_of_your_arena> info. It will tell you there, if you have forgotten something._
-_You can now add as many arenas as you want. You can get an overview over you arenas by typing /pb arena list._
+_That's it! Your arena should now be ready. You can check this by typing `/pb arena <name_of_your_arena>` info. It will tell you there, if you have forgotten something._
+_You can now add as many arenas as you want. You can get an overview over you arenas by typing `/pb arena list`._
 
 _However, in order to play your new arena you will need to setup a lobby._
 
@@ -47,17 +47,17 @@ _However, in order to play your new arena you will need to setup a lobby._
 
 The lobby is the place where player meet, when they want to play paintball. A lobby can always run one match at a time. Dead players are sent back into the lobby where they have to wait for the current match end.
 
-Just like the arenas, you can build your lobby any way you want. BUT make sure players can't leave from there, without typing the /pb leave command. Because otherwise Paintball will think that these players are still playing paintball and they will have benefits in others parts of your server, like not receiving damage etc..
+Just like the arenas, you can build your lobby any way you want. BUT make sure players can't leave from there, without typing the `/pb leave` command. Because otherwise Paintball will think that these players are still playing paintball and they will have benefits in others parts of your server, like not receiving damage etc..
 
 #### You create the lobby be setting a spawn point for it: 
-Go to the position you want the spawn point of the lobby to be and type: /pb admin lobby spawn
+Go to the position you want the spawn point of the lobby to be and type: `/pb admin lobby spawn`
 
-Now you are done: Players can now join Paintball by typing /pb join and will spawn at the lobby spawn point which you have just set.
-They will be moved into a random team when a match starts. Alternatively they can choose a specific team by typing /pb red or /pb blue or can join matches as spectator by typing /pb spec. 
-They can also just hang around in the lobby without participating in matches by typing /pb lobby or /pb leave team, if they have joined a team before.
-And they can also choose to again be randomly moved into a team when a match starts by typing /pb random. 
+Now you are done: Players can now join Paintball by typing `/pb join` and will spawn at the lobby spawn point which you have just set.
+They will be moved into a random team when a match starts. Alternatively they can choose a specific team by typing `/pb red` or `/pb blue` or can join matches as spectator by typing `/pb spec`. 
+They can also just hang around in the lobby without participating in matches by typing `/pb lobby` or `/pb leave team`, if they have joined a team before.
+And they can also choose to again be randomly moved into a team when a match starts by typing `/pb random`. 
 
-The match will automatically start when enough players joined the lobby. You can get an overview over the players in the lobby by typing /pb list.
+The match will automatically start when enough players joined the lobby. You can get an overview over the players in the lobby by typing `/pb list`.
 
 
 ## That's it!
