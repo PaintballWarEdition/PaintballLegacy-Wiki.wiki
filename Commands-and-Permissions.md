@@ -43,15 +43,15 @@
 ## Command	Discription	Permission
 * /pb arena - Displays the arena help page	- paintball.admin
 * /pb arena ARENANAME - Creates a new arena	
-* /pb arena <name> blue spawn	    - Creates a blue spawn point	
-* /pb arena <name> red	spawn       - Creates a red spawn point	
-* /pb arena <name> spec	spawn       - Creates a spawn point for spectators	
-* /pb arena <name> remove	    - Deletes the arena	
-* /pb arena <name> delblue spawn    - Deletes the blue spawn points	
-* /pb arena <name> delred spawn	    - Deletes the red spawn points	
-* /pb arena <name> delspec spawn    - Deletes the spectator spawn points	
-* /pb arena <name> disable	    - Disables an arena	
-* /pb arena <name> enable	    - Enables an arena	
+* /pb arena ARENANAME blue spawn	    - Creates a blue spawn point	
+* /pb arena ARENANAME red	spawn       - Creates a red spawn point	
+* /pb arena ARENANAME spec	spawn       - Creates a spawn point for spectators	
+* /pb arena ARENANAME remove	    - Deletes the arena	
+* /pb arena ARENANAME delblue spawn    - Deletes the blue spawn points	
+* /pb arena ARENANAME delred spawn	    - Deletes the red spawn points	
+* /pb arena ARENANAME delspec spawn    - Deletes the spectator spawn points	
+* /pb arena ARENANAME disable	    - Disables an arena	
+* /pb arena ARENANAME enable	    - Enables an arena	
 * /pb arena info <name>	            - Get some information on the arena	
 * /pb arena list	            - Displays a list of all arenas
 
