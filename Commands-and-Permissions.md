@@ -42,18 +42,18 @@
 # Arena commands for admins
 ## Command	Discription	Permission
 * /pb arena - Displays the arena help page	- paintball.admin
-* /pb arena ARENANAME - Creates a new arena	
-* /pb arena ARENANAME blue spawn	    - Creates a blue spawn point	
-* /pb arena ARENANAME red	spawn       - Creates a red spawn point	
-* /pb arena ARENANAME spec	spawn       - Creates a spawn point for spectators	
-* /pb arena ARENANAME remove	    - Deletes the arena	
-* /pb arena ARENANAME delblue spawn    - Deletes the blue spawn points	
-* /pb arena ARENANAME delred spawn	    - Deletes the red spawn points	
-* /pb arena ARENANAME delspec spawn    - Deletes the spectator spawn points	
-* /pb arena ARENANAME disable	    - Disables an arena	
-* /pb arena ARENANAME enable	    - Enables an arena	
-* /pb arena info <name>	            - Get some information on the arena	
-* /pb arena list	            - Displays a list of all arenas
+* /pb arena <name> - Creates a new arena	
+* /pb arena <name> blue	- Creates a blue spawn point	
+* /pb arena <name> red	- Creates a red spawn point	
+* /pb arena <name> spec	- Creates a spawn point for spectators	
+* /pb arena <name> remove	- Deletes the arena	
+* /pb arena <name> delblue	- Deletes the blue spawn points	
+* /pb arena <name> delred	- Deletes the red spawn points	
+* /pb arena <name> delspec	- Deletes the spectator spawn points	
+* /pb arena <name> disable	- Disables an arena	
+* /pb arena <name> enable	- Enables an arena	
+* /pb arena info <name>	- Get some information on the arena	
+* /pb arena list	- Displays a list of all arenas
 
 [<- Previous Page](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/How-to-Start) │ [Next Page ->](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Command-Signs-and-Stats-Signs)
 
