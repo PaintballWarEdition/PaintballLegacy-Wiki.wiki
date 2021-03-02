@@ -42,7 +42,7 @@
 # Arena commands for admins
 ## Command	Discription	Permission
 * /pb arena - Displays the arena help page	- paintball.admin
-* /pb arena <name> - Creates a new arena	
+* /pb arena ARENANAME - Creates a new arena	
 * /pb arena <name> blue spawn	    - Creates a blue spawn point	
 * /pb arena <name> red	spawn       - Creates a red spawn point	
 * /pb arena <name> spec	spawn       - Creates a spawn point for spectators	
