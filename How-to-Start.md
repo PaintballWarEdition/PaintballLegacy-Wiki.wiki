@@ -52,7 +52,7 @@ Just like the arenas, you can build your lobby any way you want. BUT make sure p
 #### You create the lobby be setting a spawn point for it: 
 Go to the position you want the spawn point of the lobby to be and type: /pb admin lobby spawn
 
-Now you are done: Players can now join Paintball by typing /pb join and will will spawn at the lobby spawn point which you have just set.
+Now you are done: Players can now join Paintball by typing /pb join and will spawn at the lobby spawn point which you have just set.
 They will be moved into a random team when a match starts. Alternatively they can choose a specific team by typing /pb red or /pb blue or can join matches as spectator by typing /pb spec. 
 They can also just hang around in the lobby without participating in matches by typing /pb lobby or /pb leave team, if they have joined a team before.
 And they can also choose to again be randomly moved into a team when a match starts by typing /pb random. 
