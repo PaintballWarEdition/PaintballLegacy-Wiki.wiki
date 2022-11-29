@@ -16,6 +16,7 @@
 
 [Issues](https://github.com/PaintballWarEdition/Paintball-Legacy-Wiki/wiki/Issues)
 
+[PlaceholderAPI](https://github.com/PaintballWarEdition/PaintballLegacy-Wiki/wiki/PlaceholderAPI)
 
 ***
 
